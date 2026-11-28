@@ -33,7 +33,7 @@ public class QuestionService {
             }
             i++;
         }
-        System.out.println("Your scoer is "score);
+        System.out.println("Your score is " + score);
     }
 
 }
